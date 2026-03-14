@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+joblib
+matplotlib
+jupyter
+tensorflow
+keras
